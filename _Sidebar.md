@@ -1,1 +1,1 @@
-### Wait, what is this? It's a custom side bar, which I guess is meant to stay put when browsing the wiki pages.
+### Custom side bar. Meant to stay put when browsing the wiki pages.
