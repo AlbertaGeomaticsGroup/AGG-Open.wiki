@@ -1,1 +1,1 @@
-## This is the footer. Again, meant to remain in place while github pages are being navigated.
+## This is the footer. Meant to remain in place while github pages are being navigated.
