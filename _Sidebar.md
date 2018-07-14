@@ -1,1 +1,1 @@
-### Custom side bar. Meant to stay put when browsing the wiki pages.
+# How many pages per wiki?
