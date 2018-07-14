@@ -1,1 +1,2 @@
-Welcome to the Test wiki! This repository is meant to be used as a sandbox in figuring out GitHub.
+Welcome to the Test wiki! 
+This wiki will be used to gather information gained during the code repository pilot project. A how to for GitHub.
